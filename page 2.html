@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 2</title>
+    <link rel="stylesheet" href="css/page 2.css"/>
+</head>
+<body>
+    <div class = "item xmen">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>
+    <div class = "item">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>    
+    <div class = "item">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>    
+    <div class = "item">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>    
+    <div class = "item">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>    
+    <div class = "item">
+        <img src="imgs/sdgb.png"/>
+        <h3>
+            brawl stars
+        </h3>
+        <p>
+            10/2/2026
+        </p>
+        <p>
+            - LNG -
+        </p>
+    </div>
+    <div class ="fan" id="fan-box">
+        <img src = "imgs/canh-quat-hatari-25-inch.png"/>
+    </div>
+
+    <button type="button" onclick="tonghop()">ON-OFF</button>
+    <button type="button" onclick="tonghop()">LEVEL</button>
+
+    <script type="text/javascript">
+        var x = 10;
+        // alert(x);
+        x = x + 20;
+        // alert(x):
+
+        function quatquay(){
+            var f = document.querySelector("#fan-box");
+            //f.style.backgroundColor = "red";
+            f.classList.add("box-xoay");
+        }
+
+        function quattat(){
+            var f = document.querySelector("#fan-box");
+            // f.style.backgroundColor = "red";
+            f.classList.remove("box-xoay");
+        }
+        var kiemtra = 0;
+        function tonghop(){
+            if (kiemtra == 0){
+                lvl1();
+                kiemtra = 1;
+            }
+            else{
+                quattat();
+                kiemtra = 0;
+            }
+        }
+        
+        function lvl1(){
+            var f = document.querySelector("#fan-box");
+            // f.style.backgroundColor = "red";
+            f.classList.add("xoay-lvl1");
+        }
+
+        function lvl2(){
+            var f = document.querySelector("#fan-box");
+            // f.style.backgroundColor = "red";
+            f.classList.add("xoay-lvl2");
+        }
+
+        function lvl3(){
+            var f = document.querySelector("#fan-box");
+            // f.style.backgroundColor = "red";
+            f.classList.add("xoay-lvl3");
+        }
+        
+    </script>
+</body>
+</html>
